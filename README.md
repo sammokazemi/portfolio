@@ -27,7 +27,6 @@ This repository is the source for his portfolio.
 | --- | --- |
 | [Planet Pooyah](https://sammokazemi.github.io/portfolio/projects/planet-pooyah/) | Game-like app teaching Persian and Iranian culture to diaspora children, in Next.js, Capacitor, and Laravel |
 | [ClearPath Virtual Health](https://sammokazemi.github.io/portfolio/projects/clearpath/) | HIPAA-compliant CCM/RPM platform with Medicare billing workflows |
-| [Dark Circles](https://sammokazemi.github.io/portfolio/projects/dark-circles/) | Website for a 30-episode vertical dark comedy, in Astro |
 
 The [resume](https://sammokazemi.github.io/portfolio/#resume) is on the home page, with a
 PDF download.

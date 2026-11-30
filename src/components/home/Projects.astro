@@ -4,7 +4,6 @@ import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import { url } from '../../lib/url';
 import clearpathPreview from '../../assets/photos/clearpath-preview.png';
-import darkCirclesPreview from '../../assets/photos/dark-circles-preview.png';
 import planetPooyahPreview from '../../assets/photos/planet-pooyah-preview.png';
 
 type Project = {
@@ -41,18 +40,6 @@ const projects: Project[] = [
     tags: ['Next.js', 'TypeScript', 'Capacitor', 'Laravel API', 'Stripe'],
   },
   {
-    name: 'Dark Circles',
-    org: 'Violent Delights Productions',
-    role: 'Website Developer',
-    period: 'Oct 2026 – Present',
-    href: '/projects/dark-circles',
-    image: darkCirclesPreview,
-    imageAlt: 'The Dark Circles cover page on a desktop beside the same page on a phone, where a dark circle under a finger reveals a word in Farsi',
-    tone: 'turquoise',
-    text: 'The website for a 30-episode vertical dark comedy, designed as its lead’s flawless medical-school application, with her unfiltered inner voice scrawled in the margins and a dark circle that cuts through the paper to show it.',
-    tags: ['Astro', 'TypeScript', 'Modern CSS', 'Design system'],
-  },
-  {
     name: 'ClearPath Virtual Health',
     org: 'MedManage Solutions',
     role: 'Founding Software Engineer',
@@ -73,7 +60,7 @@ const projects: Project[] = [
   <div class="container">
     <div class="section-head projects-head reveal">
       <p class="eyebrow">Projects</p>
-      <h2>Shipped work in health, education, and media</h2>
+      <h2>Shipped work in health and education</h2>
       <p class="lead">
         Case studies from the work Sām has led: what the problem was, what he built, and what
         changed because of it.
